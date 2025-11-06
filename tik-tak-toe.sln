@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tik-tak-toe", "tik-tak-toe\tik-tak-toe.csproj", "{AF89396C-DE11-495C-97A2-EF21574CAC5A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AF89396C-DE11-495C-97A2-EF21574CAC5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AF89396C-DE11-495C-97A2-EF21574CAC5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AF89396C-DE11-495C-97A2-EF21574CAC5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AF89396C-DE11-495C-97A2-EF21574CAC5A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20249D57-BC37-429C-BCBD-D8B5C4A7B795}
+	EndGlobalSection
+EndGlobal
