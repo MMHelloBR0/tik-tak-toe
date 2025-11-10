@@ -1,11 +1,21 @@
+using System.Media;
+
 namespace tik_tak_toe
 {
     public partial class Form1 : Form
     {
+        System.Media.SoundPlayer speedPlayer =
+        new System.Media.SoundPlayer(Properties.Resources.Rain);
+
         public Form1()
         {
             InitializeComponent();
+            speedPlayer.Play();
+            SoundPlayer player = new SoundPlayer(Properties.Resources.Rain);
+            player.Load();
+            player.PlayLooping();
         }
+      
         int counter1 = 0;
         int counter2 = 0;
         int counter3 = 0;
