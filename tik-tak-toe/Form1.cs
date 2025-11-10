@@ -15,7 +15,7 @@ namespace tik_tak_toe
             player.Load();
             player.PlayLooping();
         }
-      
+
         int counter1 = 0;
         int counter2 = 0;
         int counter3 = 0;
@@ -31,6 +31,7 @@ namespace tik_tak_toe
         int counter_x = 0;
         int counter_o = 0;
 
+        int music_counter = 0;
         private void symbol()
         {
 
@@ -436,5 +437,22 @@ namespace tik_tak_toe
                 label4.Text = "";
             }
         }
+
+        private void pictureBox10_Click(object sender, EventArgs e)
+        {
+            if (music_counter == 0)
+            {
+                speedPlayer.Stop();
+                pictureBox10.Image = Properties.Resources.ljud_of;
+                music_counter = 1;
+            }
+            else
+            {
+                speedPlayer.PlayLooping();
+                pictureBox10.Image = Properties.Resources.ljud_on;
+                music_counter = 0;
+            }
+        }
     }
+    
 }
