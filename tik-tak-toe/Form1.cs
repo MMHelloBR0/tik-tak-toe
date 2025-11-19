@@ -1,3 +1,4 @@
+using System.Diagnostics.Metrics;
 using System.Media;
 
 namespace tik_tak_toe
@@ -176,176 +177,98 @@ namespace tik_tak_toe
             counter9 = 0;
         }
 
-        private void pictureBox1_Click_1(object sender, EventArgs e)
+        private int updateCounter(int counterOld)
         {
-            if (counter1 == 0)
+            int result = 0;
+            if (counterOld == 0)
             {
 
                 if (xtur)
                 {
-                    counter1 = 1;
+                    result = 1;
                 }
                 else
                 {
-                    counter1 = 2;
+                    result = 2;
                 }
                 xtur = !xtur;
 
-                symbol();
-                CheckWinner();
-
             }
+            else
+            {
+                result = counterOld;
+            }
+            return result;
+        }
+
+
+        private void pictureBox1_Click_1(object sender, EventArgs e)
+        {
+            counter1 = updateCounter(counter1);
+            symbol();
+            CheckWinner();
+
         }
 
         private void pictureBox4_Click_1(object sender, EventArgs e)
         {
-            if (counter4 == 0)
-            {
-
-                if (xtur)
-                {
-                    counter4 = 1;
-                }
-                else
-                {
-                    counter4 = 2;
-                }
-                xtur = !xtur;
-                symbol();
+            counter4 = updateCounter(counter4);
+            symbol();
                 CheckWinner();
-            }
         }
 
         private void pictureBox8_Click_1(object sender, EventArgs e)
         {
-            if (counter8 == 0)
-            {
-
-                if (xtur)
-                {
-                    counter8 = 1;
-                }
-                else
-                {
-                    counter8 = 2;
-                }
-                xtur = !xtur;
+            counter8 = updateCounter(counter8);
                 symbol();
                 CheckWinner();
-            }
         }
 
         private void pictureBox2_Click_1(object sender, EventArgs e)
         {
-            if (counter2 == 0)
-            {
-
-                if (xtur)
-                {
-                    counter2 = 1;
-                }
-                else
-                {
-                    counter2 = 2;
-                }
-                xtur = !xtur;
-                symbol();
+            counter2 = updateCounter(counter2);
+            symbol();
                 CheckWinner();
-            }
         }
 
         private void pictureBox5_Click_1(object sender, EventArgs e)
         {
-            if (counter5 == 0)
-            {
-
-                if (xtur)
-                {
-                    counter5 = 1;
-                }
-                else
-                {
-                    counter5 = 2;
-                }
-                xtur = !xtur;
-                symbol();
-                CheckWinner();
-            }
+            counter5 = updateCounter(counter5);
+            symbol();
+            CheckWinner();
+      
 
         }
 
         private void pictureBox6_Click_1(object sender, EventArgs e)
         {
-            if (counter6 == 0)
-            {
-                if (xtur)
-                {
-                    counter6 = 1;
-                }
-                else
-                {
-                    counter6 = 2;
-                }
-                xtur = !xtur;
-                symbol();
-                CheckWinner();
-            }
+            counter6 = updateCounter(counter6);
+            symbol();
+            CheckWinner();
+            
         }
 
         private void pictureBox7_Click_1(object sender, EventArgs e)
         {
-            if (counter7 == 0)
-            {
-                if (xtur)
-                {
-                    counter7 = 1;
-                }
-                else
-                {
-                    counter7 = 2;
-                }
-                xtur = !xtur;
-                symbol();
-                CheckWinner();
-            }
+            counter7 = updateCounter(counter7);
+            symbol();
+            CheckWinner();
+          
         }
 
         private void pictureBox3_Click_1(object sender, EventArgs e)
         {
-            if (counter3 == 0)
-            {
-
-                if (xtur)
-                {
-                    counter3 = 1;
-                }
-                else
-                {
-                    counter3 = 2;
-                }
-                xtur = !xtur;
-                symbol();
-                CheckWinner();
-            }
+            counter3 = updateCounter(counter3);
+            symbol();
+            CheckWinner();
         }
 
         private void pictureBox9_Click_1(object sender, EventArgs e)
         {
-            if (counter9 == 0)
-            {
-
-                if (xtur)
-                {
-                    counter9 = 1;
-                }
-                else
-                {
-                    counter9 = 2;
-                }
-                xtur = !xtur;
-                symbol();
-                CheckWinner();
-            }
+            counter9 = updateCounter(counter9);
+            symbol();
+            CheckWinner();
+    
         }
         private void CheckWinner()
         {
